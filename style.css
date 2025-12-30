@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f8cdda, #1d2b64);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Chat App */
+.chat-app {
+  width: 360px;
+  height: 620px;
+  background: #efeae2;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.chat-header {
+  background: #075e54;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.profile h4 {
+  font-size: 16px;
+}
+
+.profile span {
+  font-size: 12px;
+  color: #c7f0e2;
+}
+
+.icons span {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* Chat Area */
+.chat-area {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: url("https://i.imgur.com/0Z6ZB2y.png");
+  background-size: cover;
+  overflow-y: auto;
+}
+
+/* Message Bubbles */
+.bubble {
+  max-width: 75%;
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 18px;
+}
+
+.received {
+  background: #ffffff;
+  align-self: flex-start;
+  border-top-left-radius: 5px;
+}
+
+.sent {
+  background: #dcf8c6;
+  align-self: flex-end;
+  border-top-right-radius: 5px;
+}
+
+/* Input */
+.chat-input {
+  background: #f0f0f0;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+.chat-input span {
+  font-size: 20px;
+  cursor: pointer;
+}
